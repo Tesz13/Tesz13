@@ -46,7 +46,7 @@
 ```python
 class ThanviYadav:
 
-    role = "AI/ML Software Engineer"
+    role = "Forward Deployed Engineer"
 
     focus = [
         "Generative AI",
