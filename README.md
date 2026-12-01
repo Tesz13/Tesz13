@@ -183,7 +183,7 @@ I enjoy the engineering work between a prototype and a reliable production syste
 
 ### 🏥 Forward Deployed Engineer, AI/ML
 
-**CareFirst · Dallas, Texas · Feb 2024 to Present**
+**CareFirst · Remote · Current**
 
 Building and supporting production AI and backend systems across healthcare workflows.
 
